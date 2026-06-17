@@ -1,0 +1,5 @@
+# No third-party dependencies -- the tracker runs on the Python 3.8+ standard
+# library alone. This file is intentionally empty of requirements.
+#
+# Optional, only for the live SeatGeek provider, you'll want an API client id
+# (free) set in the SEATGEEK_CLIENT_ID environment variable -- no package needed.

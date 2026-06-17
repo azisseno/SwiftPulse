@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.wctracker/
+data/
+*.egg-info/
+.pytest_cache/
